@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T21:16:14.290422+00:00",
+  "projects": [
+    {
+      "id": "e648f625-5907-47ff-a900-d9a2f58156df",
+      "name": "Wall Planes for Distributor GA",
+      "url": "https://linear.app/higharc/project/wall-planes-for-distributor-ga-442a113f4b63",
+      "open": 97,
+      "completed": 198,
+      "total": 295,
+      "created_7d": 13,
+      "completed_7d": 3
+    },
+    {
+      "id": "930a1529-cec2-41ad-a48b-215f44d66eca",
+      "name": "Wall Planes GA for Enterprise",
+      "url": "https://linear.app/higharc/project/wall-planes-ga-for-enterprise-0ac27a1c3c1b",
+      "open": 25,
+      "completed": 17,
+      "total": 42,
+      "created_7d": 14,
+      "completed_7d": 2
+    }
+  ],
+  "totals": {
+    "open": 122,
+    "completed": 215,
+    "total": 337,
+    "created_7d": 27,
+    "completed_7d": 5
+  }
+}
